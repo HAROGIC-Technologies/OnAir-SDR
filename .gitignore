@@ -1,0 +1,70 @@
+*.cs8
+*.ts
+.DS_Store
+build-asan/
+build-packages/
+build-portable/
+build-release
+build-release/
+build-shots
+build/
+build-prof/
+recordings/
+build-windows*/
+/release/
+build-packages-arm/
+assets/
+
+# internal notes, not for the public repo
+FEATURES.md
+TASKS.md
+PROJECT_BRIEF.md
+docs/
+laptop_brief.md
+laptop_prompt.md
+
+# planning notes, kept out of the repository
+modes.md
+mode.md
+
+# local tooling and test builds
+.claude/
+CLAUDE.local.md
+/*.zip
+__pycache__/
+build-*/
+logo-concepts/
+
+# the password of the Docker image's page (packaging/docker/compose.yaml)
+packaging/docker/.env
+rust/Cargo.lock
+rust/target/
+sdk/rust/**/target/
+sdk/rust/**/Cargo.lock
+
+# Voice codec plug-ins are built by the user and never committed or shipped
+/onair-codec-*
+*/onair-codec-*.dylib
+*/onair-codec-*.so
+*/onair-codec-*.dll
+
+# agents' CI watch logs
+.ci*.log
+ios/OnAir.xcodeproj/
+ios/build/
+
+# internal working notes: never in this repository
+/scratchpad/
+/.scratch/
+/shots/
+/docs/PATHWAY.md
+/docs/ISSUE-REPLIES-*
+/docs/PR-REPLIES-*
+
+# HAROGIC local captures, calibration and verification artifacts
+.workbuddy/
+CalFile/
+*.cf32
+*.iq
+crash.txt
+*.log
