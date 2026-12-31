@@ -1,4 +1,4 @@
-# OnAir SDR — HAROGIC Edition
+# OnAir SDR — HAROGIC
 
 This fork uses the HAROGIC HTRA API directly. Hardware input is limited to
 HAROGIC USB and Ethernet receivers. The built-in test signals, IQ file playback,
